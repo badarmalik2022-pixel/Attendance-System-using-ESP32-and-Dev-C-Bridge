@@ -1,0 +1,103 @@
+Sr. No.,Student Name,Contact No.,City,Semester
+1,Ali Akbar,3001234501,Islamabad,1st Semester
+2,Ahmed Umer,3001234502,Lahore,2nd Semester
+3,Talha Youns,3001234503,Karachi,3rd Semester
+4,Usman Khan,3001234504,Rawalpindi,4th Semester
+5,Hassan,3001234505,Faisalabad,5th Semester
+6,Muhammad Bilal,3001234506,Multan,6th Semester
+7, Azhar Arshad,3001234507,Peshawar,7th Semester
+8,Zain Awan,3001234508,Quetta,8th Semester
+9,Saad Warrich,3001234509,Sialkot,1st Semester
+10,Hamza Ali,3001234510,Gujranwala,2nd Semester
+11,Sultan Awan,3001234511,Hyderabad,3rd Semester
+12,Hiba Arshad,3001234512,Bahawalpur,4th Semester
+13,Akmal Aslam,3001234513,Sargodha,5th Semester
+14,Muhammad Arshad,3001234514,Abbottabad,6th Semester
+15,Muhammad Ajmal,3001234515,Sukkur,7th Semester
+16,Muhammad Ali,3001234516,Mardan,8th Semester
+17,Ibraheem Awan,3001234517,Gujrat,1st Semester
+18,Mohsin Malik,3001234518,Sheikhupura,2nd Semester
+19,Uzair Awan,3001234519,Jhelum,3rd Semester
+20,Zaniab Arshad,3001234520,Wah Cantt,4th Semester
+21,Ayesha Arshad,3001234521,Okara,5th Semester
+22,Sadaf Shafi,3001234522,Kasur,6th Semester
+23,Munawar BiBi,3001234523,Dera Ghazi Khan,7th Semester
+24,Shafi Awan,3001234524,Chiniot,8th Semester
+25,Farzan Khan,3001234525,Nawabshah,1st Semester
+26,Hafeez Khan,3001234526,Mirpur,2nd Semester
+27,Hamza Arif,3001234527,Attock,3rd Semester
+28,M.Farooq,3001234528,Vehari,4th Semester
+29,Imran Farooq,3001234529,Khuzdar,5th Semester
+30,Rayan Imran,3001234530,Swat,6th Semester
+31,Shaheer Ahmed,3001234531,Kotli,7th Semester
+32,M.Akram,3001234532,Muzaffarabad,8th Semester
+33,Nadia Imran,3001234533,Rahim Yar Khan,1st Semester
+34,Zubaida Bibi,3001234534,Toba Tek Singh,2nd Semester
+35,Sidra Khan,3001234535,Hafizabad,3rd Semester
+36,M.Khan,3001234536,Narowal,4th Semester
+37,Hussain Ali,3001234537,Chakwal,5th Semester
+38,M.Umer,3001234538,Bhakkar,6th Semester
+39,M.Raffay,3001234539,Mianwali,7th Semester
+40,Huzaifa,3001234540,Khanewal,8th Semester
+41, Shayan Arain,3001234541,Lodhran,1st Semester
+42,Abdullah Khan\,3001234542,Pakpattan,2nd Semester
+43,Aryan Sagheer,3001234543,Nowshera,3rd Semester
+44,Kashif Raza,3001234544,Haripur,4th Semester
+45,Adnan Malik,3001234545,Gilgit,5th Semester
+46,Salman Khan,3001234546,Skardu,6th Semester
+47,Waqas Ahmed,3001234547,Turbat,7th Semester
+48,Imran Ali,3001234548,Gwadar,8th Semester
+49,Noman Tariq,3001234549,Larkana,1st Semester
+50,Faizan Khan,3001234550,Jacobabad,2nd Semester
+51,Yasir Malik,3001234551,Shikarpur,3rd Semester
+52,Shahmeer Ahmed,3001234552,Khairpur,4th Semester
+53,Adeel Raza,3001234553,Umerkot,5th Semester
+54,Asad Khan,3001234554,Badin,6th Semester
+55,Rehan Ali,3001234555,Thatta,7th Semester
+56,Taha Malik,3001234556,Jamshoro,8th Semester
+57,Muhammad Ahmed,3001234557,Dadu,1st Semester
+58,Arham Khan,3001234558,Hub,2nd Semester
+59,Zeeshan Ali,3001234559,Zhob,3rd Semester
+60,Sheryar Malik,3001234560,Chaman,4th Semester
+61,Mustafa Raza,3001234561,Bannu,5th Semester
+62,Saad Ahmed,3001234562,Kohat,6th Semester
+63,Shahbaz Khan,3001234563,DI Khan,7th Semester
+64,Rayan Ali,3001234564,Mansehra,8th Semester
+65,Mikaal Tariq,3001234565,Battagram,1st Semester
+66,Huzaib Khan,3001234566,Timergara,2nd Semester
+67,Faraz Ahmed,3001234567,Hangu,3rd Semester
+68,Hashir Malik,3001234568,Parachinar,4th Semester
+69,Sami Ullah,3001234569,Taxila,5th Semester
+70,Khizar Khan,3001234570,Murree,6th Semester
+71,Shayan Ali,3001234571,Gojra,7th Semester
+72,Asfand Ahmed,3001234572,Jaranwala,8th Semester
+73,Raheel Malik,3001234573,Kamoke,1st Semester
+74,Abbas Khan,3001234574,Wazirabad,2nd Semester
+75,Ammar Ali,3001234575,Samundri,3rd Semester
+76,Hamdan Ahmed,3001234576,Shujaabad,4th Semester
+77,Ubaid Khan,3001234577,Burewala,5th Semester
+78,Hammad Ali,3001234578,Arifwala,6th Semester
+79,Rayyan Malik,3001234579,Sahiwal,7th Semester
+80,Talal Ahmed,3001234580,Pind Dadan Khan,8th Semester
+81,Zohaib Khan,3001234581,Talagang,1st Semester
+82,Asher Ali,3001234582,Fateh Jang,2nd Semester
+83,Mudassar Ali,3001234583,Kharian,3rd Semester
+84,Saif Malik,3001234584,Dina,4th Semester
+85,Kamran Ahmed,3001234585,Gujar Khan,5th Semester
+86,Mazhar Khan,3001234586,Kot Adu,6th Semester
+87,Shahid Ali,3001234587,Layyah,7th Semester
+88,Naveed Malik,3001234588,Rajanpur,8th Semester
+89,Asrar Khan,3001234589,Muzaffargarh,1st Semester
+90,Faisal Ali,3001234590,Jampur,2nd Semester
+91,Asjad Ahmed,3001234591,Fort Abbas,3rd Semester
+92,Huzaifa Malik,3001234592,Hasilpur,4th Semester
+93,Ali Hassan,3001234593,Charsadda,5th Semester
+94,Ahmed Bilal,3001234594,Mingora,6th Semester
+95,Usama Tariq,3001234595,Batkhela,7th Semester
+96,Muneeb Khan,3001234596,Kabal,8th Semester
+97,Saqlain Malik,3001234597,Tank,1st Semester
+98,Rizwan Ahmed,3001234598,Lakki Marwat,2nd Semester
+99,Adil Khan,3001234599,Ghotki,3rd Semester
+100,Talha Ahmed,3001234600,Sanghar,4th Semester
+102,Badar,3425339043,Islamabad,2nd semester
+103,hhamza,658978655,rwp,1
